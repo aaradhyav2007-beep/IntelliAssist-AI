@@ -1,6 +1,10 @@
 # IntelliAssist AI — Smart Document AI Assistant
 
 Upload PDF, TXT and DOCX documents, then chat with them, search them by meaning, summarise them, and read their sentiment and intent. Every answer shows the passages it was built from.
+<img width="1466" height="835" alt="Screenshot 2026-12-05 at 4 10 16 PM" src="https://github.com/user-attachments/assets/ef2032de-4c7d-42f4-8c23-c3eee8340c9b" />.   <img width="1463" height="827" alt="Screenshot 2026-12-05 at 4 12 22 PM" src="https://github.com/user-attachments/assets/0d4687d2-e107-4718-9fe3-46a455d07635" />.  <img width="1469" height="835" alt="Screenshot 2026-12-05 at 4 12 03 PM" src="https://github.com/user-attachments/assets/f9ee20b0-d1f2-40ca-ac69-5f64d329a981" />.  <img width="1470" height="839" alt="Screenshot 2026-12-05 at 4 13 14 PM" src="https://github.com/user-attachments/assets/c88c2d40-f8d8-4197-8c7f-4969c3e860b8" />
+<img width="1470" height="833" alt="Screenshot 2026-12-05 at 4 13 23 PM" src="https://github.com/user-attachments/assets/c122af71-3ccd-489e-8a7c-d704fe5e6891" />
+
+
 
 ## How it maps to the project brief
 
