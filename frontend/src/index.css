@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { min-height:100%; }
+body { margin:0; background:#fbfbf7; -webkit-font-smoothing:antialiased; }
+*:focus-visible { outline:3px solid rgba(47,106,85,.28); outline-offset:2px; }

@@ -1,0 +1,100 @@
+{
+  "accessibility": {
+    "focus": "Focus rings on interactive elements with clear contrast; keyboard navigable tabs, chat inputs, and modals.",
+    "hit_targets": "Minimum 44x44px hit targets for all touch and click elements.",
+    "min_text": "12px minimum font size with high-contrast text ratios exceeding WCAG AA standards."
+  },
+  "colors": {
+    "mode": "light",
+    "surfaces": [
+      {
+        "bg": "oklch(0.985 0.005 90)",
+        "contrast_muted": 4.5,
+        "contrast_text": 12,
+        "muted_text": "oklch(0.55 0.02 90)",
+        "name": "page",
+        "text": "oklch(0.15 0.02 90)"
+      },
+      {
+        "bg": "oklch(1 0 0)",
+        "border": "oklch(0.9 0.01 90)",
+        "contrast_muted": 4.8,
+        "contrast_text": 14,
+        "muted_text": "oklch(0.5 0.02 90)",
+        "name": "card",
+        "text": "oklch(0.12 0.02 90)"
+      }
+    ]
+  },
+  "components": {
+    "buttons": "Primary: solid emerald/slate indigo button with subtle hover scale and shadow. Secondary: ghost or subtle bordered button.",
+    "cards": "Clean editorial cards with 1px border, generous internal padding, and subtle hover lift.",
+    "icons": "Lucide icons for clean, modern visual navigation.",
+    "inputs": "Clean bordered inputs with ring focus states and high-contrast text.",
+    "radius": "rounded-xl"
+  },
+  "direction": {
+    "rationale": "A sophisticated research workspace blending architectural precision with warm organic academic tones. Designed for deep focus, multi-document analysis, and effortless AI interaction.",
+    "summary": "Streamlit-style multi-document research assistant with clean split-panel workspace, live chat citations, semantic search, summaries, and sentiment analytics."
+  },
+  "entry_surfaces": {
+    "auth": "Direct entry into the research workspace.",
+    "hero": "Streamlit-style clean sidebar for document management and main workspace for tabbed AI analysis, chat, search, summaries, and insights."
+  },
+  "file_path": "/app/design_guidelines.json",
+  "imagery": {
+    "direction": "Clean analytical charts, document icons, and minimal UI illustrations.",
+    "slots": []
+  },
+  "layout": {
+    "alignment": "left_rail",
+    "density": "compact",
+    "grid": "12 columns, max-width 1600px, 6-8px gutters",
+    "sections": [
+      {
+        "composition": "Sidebar document manager with upload, multi-select checkboxes, and workspace stats.",
+        "mobile": "stack",
+        "name": "Sidebar"
+      },
+      {
+        "composition": "Main tabbed workspace: Chat with citations, Semantic Search, Summaries, Sentiment/Intent Insights, and Conversation History.",
+        "mobile": "stack",
+        "name": "Workspace Area"
+      }
+    ],
+    "spacing": "Tailwind scale p-4 to p-8 with spacious document and message cards."
+  },
+  "motion": {
+    "entrance": "Smooth fade-in and slide-up for messages and tabs using framer-motion.",
+    "hover": "Subtle shadow lift and color transition.",
+    "principles": "Purposeful transitions that give physical weight and feedback to actions without slowing down user workflow.",
+    "reduced_motion": "Instant state changes when reduced motion is preferred."
+  },
+  "release_rules": [
+    "Must support PDF, TXT, and DOCX mock/real uploads, multi-document selection, grounded AI chat with visible citations, semantic search, summaries, sentiment/intent analytics, and history."
+  ],
+  "typography": {
+    "families": [
+      {
+        "family": "Outfit",
+        "import_line": "@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700\u0026display=swap');",
+        "role": "display",
+        "why": "Modern, clean, and highly readable editorial display font."
+      },
+      {
+        "family": "Inter",
+        "import_line": "@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600\u0026display=swap');",
+        "role": "body",
+        "why": "Crisp, professional body typeface for data and research text."
+      }
+    ],
+    "scale": {
+      "body": "1rem (16px) line-height 1.5",
+      "display": "2.25rem (36px) tracking-tight",
+      "h1": "1.875rem (30px) tracking-tight",
+      "h2": "1.5rem (24px)",
+      "h3": "1.25rem (20px)",
+      "small": "0.875rem (14px)"
+    }
+  }
+}
